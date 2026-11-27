@@ -1,0 +1,6 @@
+{
+  "conf_threshold": 0.09,
+  "severity_threshold": 5.0,
+  "iou_threshold": 0.7,
+  "image_size": 640
+}

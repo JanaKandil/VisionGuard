@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+email-validator
+ultralytics
+opencv-python
+numpy
+reportlab
