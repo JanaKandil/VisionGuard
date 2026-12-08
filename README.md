@@ -75,6 +75,22 @@ visionguard/
         └── api.js
 ```
 
+## Windows quick start
+
+One-time setup (needs Python 3.10–3.12 and Node.js):
+
+```powershell
+cd backend
+py -3.11 -m venv .venv
+.venv\Scripts\python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+.venv\Scripts\python -m pip install -r requirements.txt
+cd ..\frontend
+npm install
+```
+
+After that, double-click **`start.bat`**. It opens the backend and frontend in two windows and then
+the app in your browser. Close those two windows to stop it.
+
 ## 1. Train the models (Kaggle) — optional
 
 The trained models are already included in `backend/models/`, so you can skip this step and go
